@@ -53,15 +53,3 @@ swipl -s lab3.pl
 ```prolog
 ?- sum_fw([1,2,3,4], S).
 ```
-
-## Notes & next steps
-
-- The repository also includes the PDF requirements for each lab (L1..L07). Lab 7 (PDF present) has not been added as a `.pl` solution yet.
-- If you'd like, I can:
-  - Commit this README and push it for you.
-  - Add a short usage section with sample queries per lab.
-  - Generate tests or simple runners for each lab.
-
----
-
-Created from the current `labN.pl` sources — descriptions are derived from the predicates implemented in those files.
